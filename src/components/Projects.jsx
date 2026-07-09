@@ -1,7 +1,7 @@
 const projects = [
   {
-    title: 'Taskflow — SaaS Landing Page',
-    desc: 'A conversion-focused landing page for a project management SaaS. Built with React and Tailwind from scratch — hero, features, pricing toggle, and footer. Lighthouse score 96.',
+    title: 'Trackr — Ticket Management System',
+    desc: 'A conversion-focused landing page for a lightweight Jira alternative built for dev teams. Features an interactive Kanban demo where users can create, drag, and manage tickets in real time.',
     tags: ['React', 'Tailwind CSS', 'Vercel'],
     link: 'https://trackr-landing.vercel.app/',
     accent: 'bg-brand-50 text-brand-600',
