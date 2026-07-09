@@ -77,7 +77,7 @@ const projects = [
     title: 'Aria — AI Chat Interface',
     desc: 'A sleek AI chat interface built for an early-stage startup. Features streaming responses, conversation history, prompt suggestions, and a clean minimal UI — integrated with OpenAI API on the frontend.',
     tags: ['React', 'OpenAI API', 'Tailwind CSS'],
-    link: '#',
+    link: 'https://aria-chat-one.vercel.app/',
     accent: 'bg-emerald-50 text-emerald-600',
     preview: (
       <div className="p-3 h-full flex flex-col bg-white w-full">
